@@ -1,4 +1,4 @@
-# Fashion Bay - Frontend
+# Fashion Bay
 
 Welcome to the Fashion Bay frontend! This is a modern e-commerce platform built with React and Vite, offering a seamless shopping experience for fashion enthusiasts.
 
